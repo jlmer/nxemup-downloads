@@ -1,1 +1,69 @@
-{"schema":1,"releases":[]}
+{
+  "schema": 1,
+  "releases": [
+    {
+      "schema": 1,
+      "version": "e367f5fef9c9-3ab6802e-5.1",
+      "built_at": "2026-12-11 10:21",
+      "upstream_commit": "e367f5fef9c9dfa253f2a84221d0bf83d7e8dfae",
+      "patches_sha256": "3ab6802e735e6dc144e68552288cdcb67427eb08b6e90435cbfe1f86a3bda71b",
+      "list_url": "https://pixeldrain.com/l/5Nzpenmy",
+      "files": [
+        {
+          "platform": "windows",
+          "label": "Windows x64 (PGO)",
+          "name": "NXEmuPlus-e367f5fef9c9-3ab6802e-5.1-windows-x64-pgo.zip",
+          "sha256": "ccf6bccd8dc67d79782c300ad22390e776bc475419fc68133b64577cf8c0f579",
+          "id": "byz6PZQ4",
+          "url": "https://pixeldrain.com/u/byz6PZQ4",
+          "size": 18344021
+        },
+        {
+          "platform": "android",
+          "label": "Android ARM64",
+          "name": "NXEmuPlus-e367f5fef9c9-3ab6802e-5.1-android-arm64.apk",
+          "sha256": "4a46534ee07a277f5e7705fa8bf31e75ce4e45aceb2c6ad9e76bcf8c6b677b79",
+          "id": "wpzbQ5dt",
+          "url": "https://pixeldrain.com/u/wpzbQ5dt",
+          "size": 22392541
+        },
+        {
+          "platform": "linux",
+          "label": "Linux x64",
+          "name": "NXEmuPlus-e367f5fef9c9-3ab6802e-5.1-linux-x64.tar.gz",
+          "sha256": "691c43ec0df449bc9aced42653d68146f28cd106f46c7f9356381cc786f19e1a",
+          "id": "iPRacYCb",
+          "url": "https://pixeldrain.com/u/iPRacYCb",
+          "size": 21287440
+        },
+        {
+          "platform": "macos",
+          "label": "macOS Apple Silicon",
+          "name": "NXEmuPlus-e367f5fef9c9-3ab6802e-5.1-macos-arm64.dmg",
+          "sha256": "6f711340034f814cdfb2bd745fcb967a4ac94f7075c5af3482ced442e0deb29e",
+          "id": "RrnjeECR",
+          "url": "https://pixeldrain.com/u/RrnjeECR",
+          "size": 26369939
+        },
+        {
+          "platform": "source",
+          "label": "Corresponding source",
+          "name": "NXEmuPlus-e367f5fef9c9-3ab6802e-5.1-source.tar.gz",
+          "sha256": "357bf16cf31df6a8822663d8dc8b4d49eb48454b0412e775e29d8c914d132c91",
+          "id": "TdYvLoQb",
+          "url": "https://pixeldrain.com/u/TdYvLoQb",
+          "size": 129296898
+        },
+        {
+          "platform": "checksums",
+          "label": "SHA-256 checksums",
+          "name": "SHA256SUMS.txt",
+          "id": "9JeAdW2V",
+          "url": "https://pixeldrain.com/u/9JeAdW2V",
+          "size": 595
+        }
+      ]
+    }
+  ],
+  "retired_ids": []
+}
